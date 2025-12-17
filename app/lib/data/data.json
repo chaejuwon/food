@@ -1,0 +1,404 @@
+[
+  {
+    "id": "1",
+    "name": "성수 프릳츠",
+    "category": "카페",
+    "region": "성수",
+    "rating": 4.8,
+    "images": "/images/1.jpg"
+  },
+  {
+    "id": "2",
+    "name": "어니언 안국",
+    "category": "카페",
+    "region": "안국",
+    "rating": 4.7,
+    "images": "/images/2.jpg"
+  },
+  {
+    "id": "3",
+    "name": "루프탑 라운지 소월길",
+    "category": "레스토랑",
+    "region": "이태원",
+    "rating": 4.5,
+    "images": "/images/3.jpg"
+  },
+  {
+    "id": "4",
+    "name": "낙원타코 성수",
+    "category": "레스토랑",
+    "region": "성수",
+    "rating": 4.6,
+    "images": "/images/4.jpg"
+  },
+  {
+    "id": "5",
+    "name": "을지다락",
+    "category": "술집",
+    "region": "을지로",
+    "rating": 4.4,
+    "images": "/images/5.jpg"
+  },
+  {
+    "id": "6",
+    "name": "제인버거",
+    "category": "레스토랑",
+    "region": "홍대",
+    "rating": 4.7,
+    "images": "/images/6.jpg"
+  },
+  {
+    "id": "7",
+    "name": "우래옥 본점",
+    "category": "레스토랑",
+    "region": "을지로",
+    "rating": 4.8,
+    "images": "/images/7.jpg"
+  },
+  {
+    "id": "8",
+    "name": "카페 키이로",
+    "category": "카페",
+    "region": "망원",
+    "rating": 4.6,
+    "images": "/images/8.jpg"
+  },
+  {
+    "id": "9",
+    "name": "망리단길 돈가스 무라",
+    "category": "레스토랑",
+    "region": "망원",
+    "rating": 4.5,
+    "images": "/images/9.jpg"
+  },
+  {
+    "id": "10",
+    "name": "서촌티룸",
+    "category": "카페",
+    "region": "서촌",
+    "rating": 4.7,
+    "images": "/images/10.jpg"
+  },
+  {
+    "id": "11",
+    "name": "연남살롱",
+    "category": "레스토랑",
+    "region": "연남",
+    "rating": 4.5,
+    "images": "/images/11.jpg"
+  },
+  {
+    "id": "12",
+    "name": "레스쁘아 뒤 이부",
+    "category": "레스토랑",
+    "region": "압구정",
+    "rating": 4.8,
+    "images": "/images/12.jpg"
+  },
+  {
+    "id": "13",
+    "name": "카페 어니언 도산",
+    "category": "카페",
+    "region": "도산",
+    "rating": 4.6,
+    "images": "/images/13.jpg"
+  },
+  {
+    "id": "14",
+    "name": "도쿄빙수 망원점",
+    "category": "디저트",
+    "region": "망원",
+    "rating": 4.5,
+    "images": "/images/14.jpg"
+  },
+  {
+    "id": "15",
+    "name": "어반나이프",
+    "category": "레스토랑",
+    "region": "성수",
+    "rating": 4.6,
+    "images": "/images/15.jpg"
+  },
+  {
+    "id": "16",
+    "name": "브루클린 더 버거 조인트",
+    "category": "레스토랑",
+    "region": "잠실",
+    "rating": 4.4,
+    "images": "/images/16.jpg"
+  },
+  {
+    "id": "17",
+    "name": "카페 비하인드",
+    "category": "카페",
+    "region": "강남",
+    "rating": 4.6,
+    "images": "/images/17.jpg"
+  },
+  {
+    "id": "18",
+    "name": "파이룸 한남",
+    "category": "디저트",
+    "region": "한남",
+    "rating": 4.7,
+    "images": "/images/18.jpg"
+  },
+  {
+    "id": "19",
+    "name": "오리올",
+    "category": "브런치",
+    "region": "연남",
+    "rating": 4.5,
+    "images": "/images/19.jpg"
+  },
+  {
+    "id": "20",
+    "name": "매드포갈릭 강남점",
+    "category": "레스토랑",
+    "region": "강남",
+    "rating": 4.4,
+    "images": "/images/20.jpg"
+  },
+  {
+    "id": "21",
+    "name": "버터밀크 성수점",
+    "category": "브런치",
+    "region": "성수",
+    "rating": 4.7,
+    "images": "/images/21.jpg"
+  },
+  {
+    "id": "22",
+    "name": "볼베이커리",
+    "category": "디저트",
+    "region": "종로",
+    "rating": 4.6,
+    "images": "/images/22.jpg"
+  },
+  {
+    "id": "23",
+    "name": "더파크뷰",
+    "category": "레스토랑",
+    "region": "장충",
+    "rating": 4.8,
+    "images": "/images/23.jpg"
+  },
+  {
+    "id": "24",
+    "name": "그랑핸즈 카페",
+    "category": "카페",
+    "region": "연남",
+    "rating": 4.6,
+    "images": "/images/24.jpg"
+  },
+  {
+    "id": "25",
+    "name": "카페 노티드 청담",
+    "category": "디저트",
+    "region": "청담",
+    "rating": 4.7,
+    "images": "/images/25.jpg"
+  },
+  {
+    "id": "26",
+    "name": "루프트커피 여의도",
+    "category": "카페",
+    "region": "여의도",
+    "rating": 4.4,
+    "images": "/images/26.jpg"
+  },
+  {
+    "id": "27",
+    "name": "버터 북카페",
+    "category": "카페",
+    "region": "합정",
+    "rating": 4.5,
+    "images": "/images/27.jpg"
+  },
+  {
+    "id": "28",
+    "name": "멘타 새우바",
+    "category": "레스토랑",
+    "region": "이태원",
+    "rating": 4.6,
+    "images": "/images/28.jpg"
+  },
+  {
+    "id": "29",
+    "name": "하이디라오 강남",
+    "category": "레스토랑",
+    "region": "강남",
+    "rating": 4.4,
+    "images": "/images/29.jpg"
+  },
+  {
+    "id": "30",
+    "name": "텐동 서울",
+    "category": "레스토랑",
+    "region": "합정",
+    "rating": 4.5,
+    "images": "/images/30.jpg"
+  },
+
+  {
+    "id": "31",
+    "name": "카페 글라스하우스",
+    "category": "카페",
+    "region": "송파",
+    "rating": 4.6,
+    "images": "/images/31.jpg"
+  },
+  {
+    "id": "32",
+    "name": "카페 무드앤",
+    "category": "카페",
+    "region": "신촌",
+    "rating": 4.5,
+    "images": "/images/32.jpg"
+  },
+  {
+    "id": "33",
+    "name": "델이탈리아",
+    "category": "레스토랑",
+    "region": "홍대",
+    "rating": 4.4,
+    "images": "/images/33.jpg"
+  },
+  {
+    "id": "34",
+    "name": "장진우식당",
+    "category": "레스토랑",
+    "region": "이태원",
+    "rating": 4.6,
+    "images": "/images/34.jpg"
+  },
+  {
+    "id": "35",
+    "name": "파스타리코",
+    "category": "레스토랑",
+    "region": "건대",
+    "rating": 4.4,
+    "images": "/images/35.jpg"
+  },
+  {
+    "id": "36",
+    "name": "천상화로구이",
+    "category": "레스토랑",
+    "region": "노량진",
+    "rating": 4.5,
+    "images": "/images/36.jpg"
+  },
+  {
+    "id": "37",
+    "name": "호랑이식당",
+    "category": "레스토랑",
+    "region": "홍대",
+    "rating": 4.6,
+    "images": "/images/37.jpg"
+  },
+  {
+    "id": "38",
+    "name": "오마뎅 한남",
+    "category": "분식",
+    "region": "한남",
+    "rating": 4.5,
+    "images": "/images/38.jpg"
+  },
+  {
+    "id": "39",
+    "name": "성수 연어로만",
+    "category": "레스토랑",
+    "region": "성수",
+    "rating": 4.7,
+    "images": "/images/39.jpg"
+  },
+  {
+    "id": "40",
+    "name": "청담 모터시티",
+    "category": "레스토랑",
+    "region": "청담",
+    "rating": 4.6,
+    "images": "/images/40.jpg"
+  },
+
+  {
+    "id": "41",
+    "name": "금돼지식당",
+    "category": "레스토랑",
+    "region": "신림",
+    "rating": 4.7,
+    "images": "/images/41.jpg"
+  },
+  {
+    "id": "42",
+    "name": "오복수산",
+    "category": "레스토랑",
+    "region": "망원",
+    "rating": 4.6,
+    "images": "/images/42.jpg"
+  },
+  {
+    "id": "43",
+    "name": "르꼬숑",
+    "category": "레스토랑",
+    "region": "홍대",
+    "rating": 4.5,
+    "images": "/images/43.jpg"
+  },
+  {
+    "id": "44",
+    "name": "포카칩 바",
+    "category": "술집",
+    "region": "강남",
+    "rating": 4.4,
+    "images": "/images/44.jpg"
+  },
+  {
+    "id": "45",
+    "name": "마시그래이 홍대",
+    "category": "술집",
+    "region": "홍대",
+    "rating": 4.5,
+    "images": "/images/45.jpg"
+  },
+  {
+    "id": "46",
+    "name": "루미에르 루프탑",
+    "category": "카페",
+    "region": "압구정",
+    "rating": 4.6,
+    "images": "/images/46.jpg"
+  },
+  {
+    "id": "47",
+    "name": "디저트연남 당도",
+    "category": "디저트",
+    "region": "연남",
+    "rating": 4.7,
+    "images": "/images/47.jpg"
+  },
+  {
+    "id": "48",
+    "name": "리카페 갤러리",
+    "category": "카페",
+    "region": "서초",
+    "rating": 4.5,
+    "images": "/images/48.jpg"
+  },
+  {
+    "id": "49",
+    "name": "더블유브런치",
+    "category": "브런치",
+    "region": "신촌",
+    "rating": 4.4,
+    "images": "/images/49.jpg"
+  },
+  {
+    "id": "50",
+    "name": "카페 그로브",
+    "category": "카페",
+    "region": "한남",
+    "rating": 4.6,
+    "images": "/images/50.jpg"
+  }
+]
